@@ -1,0 +1,7 @@
+import secrets
+
+def generate_api_key(length=64):
+    return secrets.token_hex(length // 2)
+
+api_key = generate_api_key()
+print("32 letters or numbers here:", api_key)
